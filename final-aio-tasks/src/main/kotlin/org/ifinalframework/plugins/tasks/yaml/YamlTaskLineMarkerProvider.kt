@@ -1,4 +1,4 @@
-package org.ifinalframework.plugins.aio.tasks.yaml
+package org.ifinalframework.plugins.tasks.yaml
 
 import com.intellij.codeInsight.daemon.LineMarkerInfo
 import com.intellij.codeInsight.daemon.LineMarkerProvider
@@ -8,7 +8,7 @@ import com.intellij.openapi.progress.ProcessCanceledException
 import com.intellij.psi.PsiComment
 import com.intellij.psi.PsiElement
 import org.ifinalframework.plugins.aio.service.BrowserService
-import org.ifinalframework.plugins.aio.tasks.TaskDocProcessor
+import org.ifinalframework.plugins.tasks.TaskDocProcessor
 import java.awt.event.MouseEvent
 
 /**

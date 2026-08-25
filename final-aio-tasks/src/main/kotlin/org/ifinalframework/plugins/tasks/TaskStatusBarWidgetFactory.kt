@@ -11,7 +11,6 @@ import com.intellij.tasks.TaskManager
 import com.intellij.util.Consumer
 import org.ifinalframework.plugins.aio.R
 import org.ifinalframework.plugins.aio.service.NotificationService
-import org.ifinalframework.plugins.aio.tasks.TasksIcons
 import org.jetbrains.annotations.NonNls
 import java.awt.event.MouseEvent
 import javax.swing.Icon

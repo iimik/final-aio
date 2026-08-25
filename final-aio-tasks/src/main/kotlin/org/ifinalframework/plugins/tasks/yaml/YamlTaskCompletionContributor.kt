@@ -1,11 +1,11 @@
-package org.ifinalframework.plugins.aio.tasks.yaml
+package org.ifinalframework.plugins.tasks.yaml
 
 import com.intellij.codeInsight.completion.*
 import com.intellij.codeInsight.lookup.LookupElementBuilder
 import com.intellij.patterns.PsiJavaPatterns
 import com.intellij.tasks.TaskManager
 import com.intellij.util.ProcessingContext
-import org.ifinalframework.plugins.aio.tasks.TasksIcons
+import org.ifinalframework.plugins.tasks.TasksIcons
 
 /**
  * YAML Task 补全

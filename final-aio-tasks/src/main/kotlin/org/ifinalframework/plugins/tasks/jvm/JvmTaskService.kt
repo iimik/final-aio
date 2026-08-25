@@ -1,12 +1,12 @@
-package org.ifinalframework.plugins.aio.tasks.jvm
+package org.ifinalframework.plugins.tasks.jvm
 
 import com.intellij.openapi.components.Service
 import com.intellij.openapi.components.service
 import com.intellij.psi.PsiElement
 import org.ifinalframework.plugins.aio.psi.service.DocService
-import org.ifinalframework.plugins.aio.tasks.TaskDoc
-import org.ifinalframework.plugins.aio.tasks.TaskService
-import org.ifinalframework.plugins.aio.tasks.TaskUtils
+import org.ifinalframework.plugins.tasks.TaskDoc
+import org.ifinalframework.plugins.tasks.TaskService
+import org.ifinalframework.plugins.tasks.TaskUtils
 
 
 /**
@@ -26,7 +26,7 @@ import org.ifinalframework.plugins.aio.tasks.TaskUtils
  * @issue 10
  * @author iimik
  * @since 0.0.1
- * @see org.ifinalframework.plugins.aio.tasks.markdown.MarkdownTaskService
+ * @see org.ifinalframework.plugins.tasks.markdown.MarkdownTaskService
  **/
 @Service
 class JvmTaskService : TaskService {

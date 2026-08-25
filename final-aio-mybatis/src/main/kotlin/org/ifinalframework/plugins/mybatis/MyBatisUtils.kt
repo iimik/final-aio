@@ -26,7 +26,7 @@ import java.util.function.Consumer
 
 
 /**
- * MyBaati 工具类
+ * MyBatis 工具类
  *
  * @author iimik
  * @since 0.0.6

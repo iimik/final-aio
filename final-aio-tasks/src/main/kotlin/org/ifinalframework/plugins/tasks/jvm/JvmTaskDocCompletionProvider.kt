@@ -1,4 +1,4 @@
-package org.ifinalframework.plugins.aio.tasks.jvm
+package org.ifinalframework.plugins.tasks.jvm
 
 import com.intellij.codeInsight.completion.CompletionParameters
 import com.intellij.codeInsight.completion.CompletionResultSet
@@ -7,7 +7,7 @@ import com.intellij.openapi.components.service
 import com.intellij.tasks.TaskManager
 import com.intellij.util.ProcessingContext
 import org.ifinalframework.plugins.aio.javadoc.JvmDocCompletionProvider
-import org.ifinalframework.plugins.aio.tasks.TaskDocProcessor
+import org.ifinalframework.plugins.tasks.TaskDocProcessor
 
 /**
  * JvmTaskDocCompletionProvider

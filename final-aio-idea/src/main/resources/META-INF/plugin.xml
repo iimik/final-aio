@@ -95,35 +95,35 @@
         <!--=============================================     Tasks     =============================================-->
         <!--=========================================================================================================-->
         <applicationService
-                serviceInterface="org.ifinalframework.plugins.aio.tasks.TaskDocProcessor"
-                serviceImplementation="org.ifinalframework.plugins.aio.tasks.processor.DefaultTaskDocProcessor"
+                serviceInterface="org.ifinalframework.plugins.tasks.TaskDocProcessor"
+                serviceImplementation="org.ifinalframework.plugins.tasks.processor.DefaultTaskDocProcessor"
         />
         <codeInsight.lineMarkerProvider
                 language="Markdown"
-                implementationClass="org.ifinalframework.plugins.aio.tasks.markdown.MarkdownTaskLineMarkerProvider"/>
+                implementationClass="org.ifinalframework.plugins.tasks.markdown.MarkdownTaskLineMarkerProvider"/>
         <codeInsight.lineMarkerProvider
                 language="UAST"
-                implementationClass="org.ifinalframework.plugins.aio.tasks.jvm.JvmTaskLineMarkerProvider"/>
+                implementationClass="org.ifinalframework.plugins.tasks.jvm.JvmTaskLineMarkerProvider"/>
         <completion.contributor
                 language="Markdown"
-                implementationClass="org.ifinalframework.plugins.aio.tasks.markdown.MarkdownTaskCompletionContributor"
+                implementationClass="org.ifinalframework.plugins.tasks.markdown.MarkdownTaskCompletionContributor"
                 order="first"
         />
         <!-- YAML -->
         <codeInsight.lineMarkerProvider
                 language="yaml"
-                implementationClass="org.ifinalframework.plugins.aio.tasks.yaml.YamlTaskLineMarkerProvider"
+                implementationClass="org.ifinalframework.plugins.tasks.yaml.YamlTaskLineMarkerProvider"
         />
         <completion.contributor
                 language="yaml"
-                implementationClass="org.ifinalframework.plugins.aio.tasks.yaml.YamlTaskCompletionContributor"
+                implementationClass="org.ifinalframework.plugins.tasks.yaml.YamlTaskCompletionContributor"
                 order="first"
         />
         <statusBarWidgetFactory
                 id="tasks"
                 implementation="org.ifinalframework.plugins.tasks.TaskStatusBarWidgetFactory"
         />
-        <typedHandler implementation="org.ifinalframework.plugins.aio.tasks.jvm.JvmTaskAtTypedHandler"/>
+        <typedHandler implementation="org.ifinalframework.plugins.tasks.jvm.JvmTaskAtTypedHandler"/>
         <psi.referenceContributor
                 language="UAST"
                 implementation="org.ifinalframework.plugins.tasks.jvm.JvmTaskPsiReferenceContributor"/>
@@ -257,7 +257,7 @@
     </extensions>
     <extensions defaultExtensionNs="org.ifinalframework.plugins.aio">
         <javadoc.jvmDocCompletionProvider
-                implementation="org.ifinalframework.plugins.aio.tasks.jvm.JvmTaskDocCompletionProvider"/>
+                implementation="org.ifinalframework.plugins.tasks.jvm.JvmTaskDocCompletionProvider"/>
     </extensions>
 
 </idea-plugin>

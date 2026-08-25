@@ -1,4 +1,4 @@
-package org.ifinalframework.plugins.aio.tasks.jvm
+package org.ifinalframework.plugins.tasks.jvm
 
 import com.intellij.codeInsight.daemon.LineMarkerInfo
 import com.intellij.codeInsight.daemon.LineMarkerProvider
@@ -6,7 +6,7 @@ import com.intellij.codeInsight.navigation.NavigationGutterIconBuilder
 import com.intellij.openapi.components.service
 import com.intellij.psi.PsiElement
 import org.ifinalframework.plugins.aio.service.BrowserService
-import org.ifinalframework.plugins.aio.tasks.TaskDocProcessor
+import org.ifinalframework.plugins.tasks.TaskDocProcessor
 import java.awt.event.MouseEvent
 import java.util.concurrent.CancellationException
 
@@ -17,7 +17,7 @@ import java.util.concurrent.CancellationException
  * @issue 10
  * @author iimik
  * @since 0.0.1
- * @see org.ifinalframework.plugins.aio.tasks.markdown.MarkdownTaskLineMarkerProvider
+ * @see org.ifinalframework.plugins.tasks.markdown.MarkdownTaskLineMarkerProvider
  **/
 class JvmTaskLineMarkerProvider : LineMarkerProvider {
 

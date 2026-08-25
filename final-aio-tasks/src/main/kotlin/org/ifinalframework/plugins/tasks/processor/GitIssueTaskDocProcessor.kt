@@ -1,10 +1,14 @@
-package org.ifinalframework.plugins.aio.tasks.processor
+package org.ifinalframework.plugins.tasks.processor
 
 import com.intellij.openapi.project.Project
 import com.intellij.tasks.Task
 import org.ifinalframework.plugins.aio.common.util.getService
 import org.ifinalframework.plugins.aio.git.GitService
-import org.ifinalframework.plugins.aio.tasks.*
+import org.ifinalframework.plugins.tasks.GitIssueUrlFormatter
+import org.ifinalframework.plugins.tasks.GitVendorIssueUrlFormatter
+import org.ifinalframework.plugins.tasks.TaskDoc
+import org.ifinalframework.plugins.tasks.TaskDocProcessor
+import org.ifinalframework.plugins.tasks.TasksIcons
 
 /**
  * GitIssueTaskDocProcessor

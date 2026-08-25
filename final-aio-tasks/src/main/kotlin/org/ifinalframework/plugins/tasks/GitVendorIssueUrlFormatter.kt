@@ -1,4 +1,4 @@
-package org.ifinalframework.plugins.aio.tasks
+package org.ifinalframework.plugins.tasks
 
 import git4idea.repo.GitRemote
 import org.ifinalframework.plugins.aio.git.GitVendor

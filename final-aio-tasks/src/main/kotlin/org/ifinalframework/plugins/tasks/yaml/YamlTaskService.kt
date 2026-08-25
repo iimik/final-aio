@@ -1,11 +1,11 @@
-package org.ifinalframework.plugins.aio.tasks.yaml
+package org.ifinalframework.plugins.tasks.yaml
 
 import com.intellij.openapi.components.Service
 import com.intellij.psi.PsiComment
 import com.intellij.psi.PsiElement
-import org.ifinalframework.plugins.aio.tasks.TaskDoc
-import org.ifinalframework.plugins.aio.tasks.TaskService
-import org.ifinalframework.plugins.aio.tasks.TaskUtils
+import org.ifinalframework.plugins.tasks.TaskDoc
+import org.ifinalframework.plugins.tasks.TaskService
+import org.ifinalframework.plugins.tasks.TaskUtils
 
 /**
  * YamlTaskDocService

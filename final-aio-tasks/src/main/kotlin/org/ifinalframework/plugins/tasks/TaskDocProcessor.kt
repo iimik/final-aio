@@ -1,4 +1,4 @@
-package org.ifinalframework.plugins.aio.tasks
+package org.ifinalframework.plugins.tasks
 
 import com.intellij.openapi.project.Project
 import com.intellij.tasks.Task

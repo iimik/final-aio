@@ -1,9 +1,9 @@
-package org.ifinalframework.plugins.aio.tasks.processor
+package org.ifinalframework.plugins.tasks.processor
 
 import com.intellij.openapi.project.Project
 import com.intellij.tasks.Task
-import org.ifinalframework.plugins.aio.tasks.TaskDoc
-import org.ifinalframework.plugins.aio.tasks.TaskDocProcessor
+import org.ifinalframework.plugins.tasks.TaskDoc
+import org.ifinalframework.plugins.tasks.TaskDocProcessor
 
 /**
  * TaskDocProcessors

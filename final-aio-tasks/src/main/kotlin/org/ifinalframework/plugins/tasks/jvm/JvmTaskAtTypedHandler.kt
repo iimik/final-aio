@@ -1,4 +1,4 @@
-package org.ifinalframework.plugins.aio.tasks.jvm
+package org.ifinalframework.plugins.tasks.jvm
 
 import com.intellij.codeInsight.completion.CodeCompletionHandlerBase
 import com.intellij.codeInsight.completion.CompletionType

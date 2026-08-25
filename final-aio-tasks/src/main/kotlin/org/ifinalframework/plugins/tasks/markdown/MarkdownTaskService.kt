@@ -1,12 +1,12 @@
-package org.ifinalframework.plugins.aio.tasks.markdown
+package org.ifinalframework.plugins.tasks.markdown
 
 import com.intellij.openapi.components.Service
 import com.intellij.openapi.diagnostic.logger
 import com.intellij.psi.PsiElement
 import com.intellij.psi.impl.source.tree.LeafPsiElement
-import org.ifinalframework.plugins.aio.tasks.TaskDoc
-import org.ifinalframework.plugins.aio.tasks.TaskService
-import org.ifinalframework.plugins.aio.tasks.TasksIcons
+import org.ifinalframework.plugins.tasks.TaskDoc
+import org.ifinalframework.plugins.tasks.TaskService
+import org.ifinalframework.plugins.tasks.TasksIcons
 
 
 /**
@@ -17,7 +17,7 @@ import org.ifinalframework.plugins.aio.tasks.TasksIcons
  * @issue 18
  * @author iimik
  * @since 0.0.2
- * @see org.ifinalframework.plugins.aio.tasks.jvm.JvmTaskService
+ * @see org.ifinalframework.plugins.tasks.jvm.JvmTaskService
  **/
 @Service
 class MarkdownTaskService : TaskService {

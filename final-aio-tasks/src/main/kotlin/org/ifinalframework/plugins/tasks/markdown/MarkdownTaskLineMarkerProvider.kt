@@ -1,4 +1,4 @@
-package org.ifinalframework.plugins.aio.tasks.markdown
+package org.ifinalframework.plugins.tasks.markdown
 
 import com.intellij.codeInsight.daemon.LineMarkerInfo
 import com.intellij.codeInsight.daemon.LineMarkerProvider
@@ -7,7 +7,7 @@ import com.intellij.openapi.components.service
 import com.intellij.openapi.progress.ProcessCanceledException
 import com.intellij.psi.PsiElement
 import org.ifinalframework.plugins.aio.service.BrowserService
-import org.ifinalframework.plugins.aio.tasks.TaskDocProcessor
+import org.ifinalframework.plugins.tasks.TaskDocProcessor
 import java.awt.event.MouseEvent
 
 
@@ -17,7 +17,7 @@ import java.awt.event.MouseEvent
  * @issue 10
  * @author iimik
  * @since 0.0.1
- * @see org.ifinalframework.plugins.aio.tasks.jvm.JvmTaskLineMarkerProvider
+ * @see org.ifinalframework.plugins.tasks.jvm.JvmTaskLineMarkerProvider
  **/
 class MarkdownTaskLineMarkerProvider : LineMarkerProvider {
 

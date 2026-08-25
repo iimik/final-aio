@@ -1,2 +1,2 @@
-org.ifinalframework.plugins.aio.tasks.jvm.JvmTaskService
+org.ifinalframework.plugins.tasks.jvm.JvmTaskService
 org.ifinalframework.plugins.aio.tasks.markdown.MarkdownTaskService

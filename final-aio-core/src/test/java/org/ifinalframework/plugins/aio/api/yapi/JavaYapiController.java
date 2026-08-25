@@ -22,7 +22,7 @@ public class JavaYapiController {
      *
      * @return
      */
-    @GetMapping("/value")
+    @GetMapping({"/value","/value2"})
     public String index () {
         // # 17
         return "index";

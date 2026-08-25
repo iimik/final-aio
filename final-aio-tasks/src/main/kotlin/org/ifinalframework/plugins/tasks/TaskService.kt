@@ -1,9 +1,9 @@
-package org.ifinalframework.plugins.aio.tasks
+package org.ifinalframework.plugins.tasks
 
 import com.intellij.psi.PsiElement
 import org.ifinalframework.plugins.aio.spi.annotation.LanguageSpi
-import org.ifinalframework.plugins.aio.tasks.jvm.JvmTaskService
-import org.ifinalframework.plugins.aio.tasks.markdown.MarkdownTaskService
+import org.ifinalframework.plugins.tasks.jvm.JvmTaskService
+import org.ifinalframework.plugins.tasks.markdown.MarkdownTaskService
 
 
 /**

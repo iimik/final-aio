@@ -5,8 +5,6 @@ import com.intellij.openapi.paths.WebReference
 import com.intellij.openapi.util.NlsSafe
 import com.intellij.openapi.util.TextRange
 import com.intellij.psi.PsiElement
-import org.ifinalframework.plugins.aio.tasks.TaskDoc
-import org.ifinalframework.plugins.aio.tasks.TaskDocProcessor
 
 
 /**

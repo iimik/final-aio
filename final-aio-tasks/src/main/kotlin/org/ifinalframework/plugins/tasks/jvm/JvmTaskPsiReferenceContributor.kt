@@ -7,7 +7,6 @@ import com.intellij.patterns.PlatformPatterns
 import com.intellij.psi.*
 import com.intellij.psi.javadoc.PsiDocTag
 import com.intellij.util.ProcessingContext
-import org.ifinalframework.plugins.aio.tasks.jvm.JvmTaskService
 import org.ifinalframework.plugins.tasks.TaskPsiReference
 import org.jetbrains.kotlin.idea.KotlinLanguage
 import org.jetbrains.kotlin.lexer.KtTokens
