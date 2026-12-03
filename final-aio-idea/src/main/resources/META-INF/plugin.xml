@@ -94,6 +94,7 @@
         <!--=========================================================================================================-->
         <!--=============================================     Tasks     =============================================-->
         <!--=========================================================================================================-->
+
         <applicationService
                 serviceInterface="org.ifinalframework.plugins.tasks.TaskDocProcessor"
                 serviceImplementation="org.ifinalframework.plugins.tasks.processor.DefaultTaskDocProcessor"
@@ -127,6 +128,7 @@
         <psi.referenceContributor
                 language="UAST"
                 implementation="org.ifinalframework.plugins.tasks.jvm.JvmTaskPsiReferenceContributor"/>
+        <postStartupActivity implementation="org.ifinalframework.plugins.tasks.TaskDeleteProjectActivity" />
         <!--=========================================================================================================-->
         <!--=============================================    MyBatis    =============================================-->
         <!--=========================================================================================================-->
